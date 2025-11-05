@@ -1,0 +1,58 @@
+﻿# -----------------------------
+# Python & FastAPI Project Ignore
+# -----------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+pip-wheel-metadata/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE configs
+.vscode/
+.idea/
+*.swp
+
+# Compiled models / weights
+*.pt
+*.pth
+*.onnx
+
+# Docker and build cache
+*.env
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.spec
+
+# Cache folders
+.cache/
+.pytest_cache/
+.mypy_cache/
+__pypackages__/
+
+# Jupyter / Kaggle artifacts
+.ipynb_checkpoints/
+.kaggle/
+
+# -----------------------------
+# End of .gitignore
+# -----------------------------
